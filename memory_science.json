@@ -502,6 +502,15 @@
         "clarity": 9.0,
         "coherence": 9.0,
         "overall": 7.14
+      },
+      "final_qa": {
+        "footage_matches_narration": 6,
+        "visual_variety": 8,
+        "caption_legible": 9,
+        "narration_flow": 8,
+        "biggest_issue": "Several visuals like the candle and underwater cave feel loosely related or metaphoric rather than clearly explaining magnetic pole reversals.",
+        "audio_judged": true,
+        "aborted": false
       }
     }
   ]
