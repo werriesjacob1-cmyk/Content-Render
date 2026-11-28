@@ -1,97 +1,88 @@
 {
-  "title": "The Shrimp That Boils Water",
-  "viewer_job": "SOCIAL_CURRENCY",
-  "keyword": "pistol shrimp",
-  "metaphor": "underwater sonic weapon",
-  "vibe": "chaotic",
-  "hook": "A two-inch shrimp can punch water hard enough to spark actual light.",
-  "hook_headline": "HOTTER THAN THE SUN",
-  "script": "A two-inch shrimp can punch water hard enough to spark actual light. How does a tiny claw create temperatures nearly as hot as the Sun? The pistol shrimp locks its claw like a spring, loading muscle power into a biological catapult. When it snaps, a high-speed water jet rips open an empty cavitation bubble. Then the bubble collapses. The imploding void reaches over 4,700 degrees, flashing with light before the heat can spread. That shockwave stuns prey instantly and can even blind military submarine sonar. All sparked by a strike faster than a bullet underwater.",
+  "title": "When North Becomes South",
+  "viewer_job": "MYTH_BUSTER",
+  "keyword": "pole reversal",
+  "metaphor": "magnetic pole reversal",
+  "vibe": "awe",
+  "hook": "Your compass will one day point directly toward Antarctica.",
+  "hook_headline": "YOUR COMPASS WILL FLIP",
+  "script": "Your compass will one day point directly toward Antarctica. What if your compass pointed south for an entire era? Deep beneath your feet, churning liquid iron generates our magnetic shield inside a molten core. That swirling engine triggers a complete pole reversal every few hundred thousand years. The last full flip happened 780,000 years ago. The record of these flips is frozen into rock on the ocean floor like a planet-wide barcode. Solid ground feels permanent, but the invisible directions guiding you are constantly in motion.",
   "scenes": [
     {
       "id": 1,
       "duration": 4,
-      "voiceover": "A two-inch shrimp can punch water hard enough to spark actual light.",
-      "on_screen_text": "PUNCHING LIGHT",
-      "search_query": "pistol shrimp reef",
+      "voiceover": "Your compass will one day point directly toward Antarctica.",
+      "on_screen_text": "COMPASS POINTS SOUTH",
+      "search_query": "compass needle closeup",
       "motion": "zoom_in",
       "footage_mode": "ai"
     },
     {
       "id": 2,
       "duration": 4,
-      "voiceover": "How does a tiny claw create temperatures nearly as hot as the Sun?",
-      "on_screen_text": "PISTOL SHRIMP SECRET",
-      "search_query": "coral reef shrimp",
-      "motion": "static",
+      "voiceover": "What if your compass pointed south for an entire era?",
+      "on_screen_text": "NORTH BECOMES SOUTH?",
+      "search_query": "vintage brass compass",
+      "motion": "pan",
       "footage_mode": "real"
     },
     {
       "id": 3,
       "duration": 5,
-      "voiceover": "The pistol shrimp locks its claw like a spring, loading muscle power into a biological catapult.",
-      "on_screen_text": "BIOLOGICAL CATAPULT",
-      "search_query": "pistol shrimp claw",
+      "voiceover": "Deep beneath your feet, churning liquid iron generates our magnetic shield inside a molten core.",
+      "on_screen_text": "SWIRLING MOLTEN CORE",
+      "search_query": "molten lava flow",
       "motion": "zoom_out",
       "footage_mode": "real"
     },
     {
       "id": 4,
-      "duration": 4,
-      "voiceover": "When it snaps, a high-speed water jet rips open an empty cavitation bubble.",
-      "on_screen_text": "CAVITATION BUBBLE",
-      "search_query": "underwater bubbles macro",
+      "duration": 5,
+      "voiceover": "That swirling engine triggers a complete pole reversal every few hundred thousand years.",
+      "on_screen_text": "TOTAL POLE REVERSAL",
+      "search_query": "earth from space",
       "motion": "zoom_in",
       "footage_mode": "real"
     },
     {
       "id": 5,
-      "duration": 2,
-      "voiceover": "Then the bubble collapses.",
-      "on_screen_text": "SUDDEN COLLAPSE",
-      "search_query": "water splash macro motion",
-      "motion": "static",
+      "duration": 3,
+      "voiceover": "The last full flip happened 780,000 years ago.",
+      "on_screen_text": "780,000 YEARS AGO",
+      "search_query": "arctic sea ice",
+      "motion": "zoom_in",
       "footage_mode": "real"
     },
     {
       "id": 6,
-      "duration": 5,
-      "voiceover": "The imploding void reaches over 4,700 degrees, flashing with light before the heat can spread.",
-      "on_screen_text": "4700 DEGREES",
-      "search_query": "underwater light flash",
+      "duration": 6,
+      "voiceover": "The record of these flips is frozen into rock on the ocean floor like a planet-wide barcode.",
+      "on_screen_text": "OCEAN FLOOR BARCODE",
+      "search_query": "underwater volcanic rock",
       "motion": "zoom_in",
       "footage_mode": "real"
     },
     {
       "id": 7,
-      "duration": 4,
-      "voiceover": "That shockwave stuns prey instantly and can even blind military submarine sonar.",
-      "on_screen_text": "BLINDING SONAR",
-      "search_query": "submarine underwater ocean",
-      "motion": "zoom_in",
-      "footage_mode": "real"
-    },
-    {
-      "id": 8,
-      "duration": 4,
-      "voiceover": "All sparked by a strike faster than a bullet underwater.",
-      "on_screen_text": "THE PISTOL SHRIMP",
-      "search_query": "pistol shrimp hunting",
-      "motion": "zoom_out",
+      "duration": 5,
+      "voiceover": "Solid ground feels permanent, but the invisible directions guiding you are constantly in motion.",
+      "on_screen_text": "NOTHING IS FIXED",
+      "search_query": "traveler looking at map",
+      "motion": "pan",
       "footage_mode": "ai"
     }
   ],
   "captions": [
-    "The pistol shrimp punches hard enough to mimic the Sun. Did you think the flash came from the claw itself, or the collapsing water?",
-    "Nature packed an implosion furnace into a two-inch crustacean.",
-    "Why pistol shrimp can out-shout military submarines using cavitation physics."
+    "Did you think magnetic north was permanent, or did you know about Earth's pole reversal history?",
+    "Every compass needle on Earth will eventually flip directions.",
+    "The ocean floor holds the barcode of our planet's shifting magnetic field."
   ],
   "hashtags": [
-    "#ocean",
-    "#nature",
-    "#physics",
-    "#animals",
+    "#geology",
+    "#earth",
     "#science",
+    "#space",
+    "#physics",
     "#learnontiktok"
   ],
   "render": {
@@ -99,7 +90,7 @@
     "rate": "-5%",
     "resolution": "1080x1920"
   },
-  "video_id": "science_2026-11-28_the-shrimp-that-boils-water",
-  "cta_style": "LOOP",
-  "domain": "animals"
+  "video_id": "science_2026-11-28_when-north-becomes-south",
+  "cta_style": "SAVE_WORTHY",
+  "domain": "earth"
 }

@@ -1,27 +1,6 @@
 {
   "history": [
     {
-      "video_id": "science_2026-09-01_lightning-storms-the-hidden-power-you-ne",
-      "metaphor": "invisible energy",
-      "viewer_job": "MYTH_BUSTER",
-      "cta_style": "COMMENT",
-      "hook_frame": "DIRECT_QUESTION",
-      "title": "Lightning Storms: The Hidden Power You Never See",
-      "fact_id": "lightning_storm",
-      "domain": "atmosphere",
-      "hook": "Your phone just got hit by a bolt from the sky.",
-      "vibe": "tense",
-      "structure": {
-        "scene_count": 8,
-        "used_whatif": true
-      },
-      "series": {
-        "name": "Weird Science, Real Life",
-        "part": 1
-      },
-      "quality": null
-    },
-    {
       "video_id": "science_2026-09-10_the-shortest-war-in-history",
       "metaphor": "history at absurd scale",
       "viewer_job": "SOCIAL_CURRENCY",
@@ -496,6 +475,33 @@
         "biggest_issue": "Footage includes irrelevant subjects like a sea turtle and scuba diver instead of focusing consistently on the pistol shrimp mechanism.",
         "audio_judged": true,
         "aborted": true
+      }
+    },
+    {
+      "video_id": "science_2026-11-28_when-north-becomes-south",
+      "metaphor": "magnetic pole reversal",
+      "viewer_job": "MYTH_BUSTER",
+      "cta_style": "SAVE_WORTHY",
+      "hook_frame": "IMPOSSIBLE_FACT",
+      "title": "When North Becomes South",
+      "fact_id": "earth_magnetic_flip",
+      "domain": "earth",
+      "hook": "Your compass will one day point directly toward Antarctica.",
+      "vibe": "awe",
+      "structure": {
+        "scene_count": 7,
+        "used_whatif": true
+      },
+      "series": null,
+      "quality": {
+        "hook": 7.0,
+        "surprise": 6.0,
+        "escalation": 6.0,
+        "payoff": 6.0,
+        "rewatch": 7.0,
+        "clarity": 9.0,
+        "coherence": 9.0,
+        "overall": 7.14
       }
     }
   ]
