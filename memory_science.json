@@ -502,6 +502,15 @@
         "clarity": 8.0,
         "coherence": 8.0,
         "overall": 7.57
+      },
+      "final_qa": {
+        "footage_matches_narration": 4,
+        "visual_variety": 4,
+        "caption_legible": 8,
+        "narration_flow": 9,
+        "biggest_issue": "Multiple frames are completely black or show irrelevant footage like a fisherman at sunset.",
+        "audio_judged": true,
+        "aborted": true
       }
     }
   ]
