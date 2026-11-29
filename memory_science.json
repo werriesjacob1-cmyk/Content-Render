@@ -1,42 +1,6 @@
 {
   "history": [
     {
-      "video_id": "science_2026-09-10_the-shortest-war-in-history",
-      "metaphor": "history at absurd scale",
-      "viewer_job": "SOCIAL_CURRENCY",
-      "cta_style": "LOOP",
-      "hook_frame": "COMPARISON_COLLISION",
-      "title": "The Shortest War in History",
-      "fact_id": "shortest_war",
-      "domain": "history",
-      "hook": "A standard television episode lasts longer than an entire international war.",
-      "vibe": "tense",
-      "structure": {
-        "scene_count": 8,
-        "used_whatif": true
-      },
-      "series": null,
-      "quality": {
-        "hook": 6.0,
-        "surprise": 7.0,
-        "escalation": 7.0,
-        "payoff": 6.0,
-        "rewatch": 5.0,
-        "clarity": 9.0,
-        "coherence": 9.0,
-        "overall": 7.0
-      },
-      "final_qa": {
-        "footage_matches_narration": 3,
-        "visual_variety": 6,
-        "caption_legible": 7,
-        "narration_flow": 4,
-        "biggest_issue": "Footage is largely generic B-roll unrelated to the Anglo-Zanzibar war, and the narration has unnatural, disjointed pauses.",
-        "audio_judged": true,
-        "aborted": true
-      }
-    },
-    {
       "video_id": "science_2026-09-10_the-universe-you-can-t-see-part-1",
       "metaphor": "kitchen counter physics",
       "viewer_job": "EXISTENTIAL_CHILL",
@@ -511,6 +475,33 @@
         "biggest_issue": "Several visuals like the candle and underwater cave feel loosely related or metaphoric rather than clearly explaining magnetic pole reversals.",
         "audio_judged": true,
         "aborted": false
+      }
+    },
+    {
+      "video_id": "science_2026-11-29_where-your-memories-actually-live",
+      "metaphor": "cellular memory code",
+      "viewer_job": "EXISTENTIAL_CHILL",
+      "cta_style": "COMMENT",
+      "hook_frame": "BODY_SCENARIO",
+      "title": "Where Your Memories Actually Live",
+      "fact_id": "sea_slime_intelligence",
+      "domain": "marine_biology",
+      "hook": "Right now, your brain stores memories using the exact chemistry of a sea slug.",
+      "vibe": "awe",
+      "structure": {
+        "scene_count": 7,
+        "used_whatif": true
+      },
+      "series": null,
+      "quality": {
+        "hook": 6.0,
+        "surprise": 8.0,
+        "escalation": 7.0,
+        "payoff": 8.0,
+        "rewatch": 8.0,
+        "clarity": 8.0,
+        "coherence": 8.0,
+        "overall": 7.57
       }
     }
   ]

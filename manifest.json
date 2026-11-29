@@ -1,96 +1,96 @@
 {
-  "title": "When North Becomes South",
-  "viewer_job": "MYTH_BUSTER",
-  "keyword": "pole reversal",
-  "metaphor": "magnetic pole reversal",
+  "title": "Where Your Memories Actually Live",
+  "viewer_job": "EXISTENTIAL_CHILL",
+  "keyword": "sea slug intelligence",
+  "metaphor": "cellular memory code",
   "vibe": "awe",
-  "hook": "Your compass will one day point directly toward Antarctica.",
-  "hook_headline": "YOUR COMPASS WILL FLIP",
-  "script": "Your compass will one day point directly toward Antarctica. What if your compass pointed south for an entire era? Deep beneath your feet, churning liquid iron generates our magnetic shield inside a molten core. That swirling engine triggers a complete pole reversal every few hundred thousand years. The last full flip happened 780,000 years ago. The record of these flips is frozen into rock on the ocean floor like a planet-wide barcode. Solid ground feels permanent, but the invisible directions guiding you are constantly in motion.",
+  "hook": "Right now, your brain stores memories using the exact chemistry of a sea slug.",
+  "hook_headline": "MEMORY IS NOT WIRED",
+  "script": "Right now, your brain stores memories using the exact chemistry of a sea slug. Could this simple creature solving problems hold the cure for human memory disorders? When scientists extracted genetic material from trained slugs and injected it into untrained ones, the learned response transferred. Physical brain connections never carried it. Even after researchers chemically dissolved their synapses, the sea slugs restored their learned intelligence intact. That shared molecular switch now drives modern trials to reverse human cognitive decline. If memories survive inside cellular code rather than wired circuits, can brain disease ever truly erase who you are?",
   "scenes": [
     {
       "id": 1,
       "duration": 4,
-      "voiceover": "Your compass will one day point directly toward Antarctica.",
-      "on_screen_text": "COMPASS POINTS SOUTH",
-      "search_query": "compass needle closeup",
+      "voiceover": "Right now, your brain stores memories using the exact chemistry of a sea slug.",
+      "on_screen_text": "SEA SLUG MEMORY",
+      "search_query": "sea slug crawling ocean reef",
       "motion": "zoom_in",
       "footage_mode": "ai"
     },
     {
       "id": 2,
-      "duration": 4,
-      "voiceover": "What if your compass pointed south for an entire era?",
-      "on_screen_text": "NORTH BECOMES SOUTH?",
-      "search_query": "vintage brass compass",
-      "motion": "pan",
+      "duration": 5,
+      "voiceover": "Could this simple creature solving problems hold the cure for human memory disorders?",
+      "on_screen_text": "SEA SLUG INTELLIGENCE",
+      "search_query": "sea slug problem-solving",
+      "motion": "zoom_in",
       "footage_mode": "real"
     },
     {
       "id": 3,
-      "duration": 5,
-      "voiceover": "Deep beneath your feet, churning liquid iron generates our magnetic shield inside a molten core.",
-      "on_screen_text": "SWIRLING MOLTEN CORE",
-      "search_query": "molten lava flow",
-      "motion": "zoom_out",
+      "duration": 6,
+      "voiceover": "When scientists extracted genetic material from trained slugs and injected it into untrained ones, the learned response transferred.",
+      "on_screen_text": "INJECTED MEMORY",
+      "search_query": "pipette dropping liquid laboratory",
+      "motion": "zoom_in",
       "footage_mode": "real"
     },
     {
       "id": 4,
-      "duration": 5,
-      "voiceover": "That swirling engine triggers a complete pole reversal every few hundred thousand years.",
-      "on_screen_text": "TOTAL POLE REVERSAL",
-      "search_query": "earth from space",
-      "motion": "zoom_in",
+      "duration": 3,
+      "voiceover": "Physical brain connections never carried it.",
+      "on_screen_text": "NOT IN SYNAPSES",
+      "search_query": "fiber optic lights glowing",
+      "motion": "static",
       "footage_mode": "real"
     },
     {
       "id": 5,
-      "duration": 3,
-      "voiceover": "The last full flip happened 780,000 years ago.",
-      "on_screen_text": "780,000 YEARS AGO",
-      "search_query": "arctic sea ice",
-      "motion": "zoom_in",
+      "duration": 6,
+      "voiceover": "Even after researchers chemically dissolved their synapses, the sea slugs restored their learned intelligence intact.",
+      "on_screen_text": "MEMORY SURVIVES",
+      "search_query": "sea slug learning experiments",
+      "motion": "zoom_out",
       "footage_mode": "real"
     },
     {
       "id": 6,
-      "duration": 6,
-      "voiceover": "The record of these flips is frozen into rock on the ocean floor like a planet-wide barcode.",
-      "on_screen_text": "OCEAN FLOOR BARCODE",
-      "search_query": "underwater volcanic rock",
-      "motion": "zoom_in",
+      "duration": 5,
+      "voiceover": "That shared molecular switch now drives modern trials to reverse human cognitive decline.",
+      "on_screen_text": "HUMAN DISCOVERY",
+      "search_query": "marine biology intelligence research",
+      "motion": "pan",
       "footage_mode": "real"
     },
     {
       "id": 7,
-      "duration": 5,
-      "voiceover": "Solid ground feels permanent, but the invisible directions guiding you are constantly in motion.",
-      "on_screen_text": "NOTHING IS FIXED",
-      "search_query": "traveler looking at map",
-      "motion": "pan",
+      "duration": 6,
+      "voiceover": "If memories survive inside cellular code rather than wired circuits, can brain disease ever truly erase who you are?",
+      "on_screen_text": "ARE MEMORIES PERMANENT",
+      "search_query": "person silhouette ocean sunset",
+      "motion": "zoom_out",
       "footage_mode": "ai"
     }
   ],
   "captions": [
-    "Did you think magnetic north was permanent, or did you know about Earth's pole reversal history?",
-    "Every compass needle on Earth will eventually flip directions.",
-    "The ocean floor holds the barcode of our planet's shifting magnetic field."
+    "Groundbreaking research into sea slug intelligence suggests memory might not be stored in brain wiring at all. Do you think memories are permanent or physical?",
+    "How sea slug intelligence is completely rewriting how neuroscientists understand human memory.",
+    "The chemistry that stores a sea slug's memories is identical to your own."
   ],
   "hashtags": [
-    "#geology",
-    "#earth",
     "#science",
-    "#space",
-    "#physics",
-    "#learnontiktok"
+    "#neuroscience",
+    "#biology",
+    "#ocean",
+    "#memory",
+    "#facts"
   ],
   "render": {
     "voice": "en-US-GuyNeural",
     "rate": "-5%",
     "resolution": "1080x1920"
   },
-  "video_id": "science_2026-11-28_when-north-becomes-south",
-  "cta_style": "SAVE_WORTHY",
-  "domain": "earth"
+  "video_id": "science_2026-11-29_where-your-memories-actually-live",
+  "cta_style": "COMMENT",
+  "domain": "marine_biology"
 }
