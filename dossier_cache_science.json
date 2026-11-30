@@ -1469,5 +1469,19 @@
       "To build a resilient collective fortress, a sacrificial subpopulation of Pseudomonas aeruginosa bacteria triggers explosive cell lysis using an endolysin enzyme to burst themselves like suicide bombers, deliberately spraying their own intact chromosomal DNA into the colony to serve as a sticky, physical mortar that armors the remaining live cells against immune attacks."
     ],
     "grounded": true
+  },
+  "a86ad9edea12eed3": {
+    "facts": [
+      "At 20\u00b0C, sound travels through normal air at 343 meters per second, but inside pure helium it accelerates to 1,007 meters per second\u2014nearly triple the speed (a 2.93-fold increase)\u2014slashing acoustic transit times across any enclosed space by roughly 66 percent.",
+      "The extreme speed bump is governed by the formula c = \u221a(\u03b3RT/M): helium is not only light (molar mass of 4.003 g/mol versus air's 28.97 g/mol), it is also a monatomic gas with an adiabatic index (\u03b3) of 1.667 compared to air's 1.4, meaning helium atoms store zero kinetic energy in molecular rotation or vibration and transfer 100% of compression energy purely through rapid translational particle collisions.",
+      "The polar opposite acoustic extreme is sulfur hexafluoride (SF\u2086): because its molar mass is an immense 146 g/mol, sound crawls through it at just 152 meters per second, causing vocal resonant frequencies to plunge by over half and creating an unnervingly deep, demonic voice without slowing the speaker's actual syllable rate.",
+      "Inhaling or projecting through helium does not make your vocal cords vibrate any faster; a speaker's fundamental pitch (F\u2080)\u2014determined strictly by the mechanical tension and mass of the vocal folds\u2014remains virtually identical, while only the resonant formant frequencies of the vocal tract cavity shift upward.",
+      "A round helium balloon behaves as a negative acoustic lens: because sound travels faster in helium than in ambient air, acoustic wavefronts bend outward via Snell's Law just like light passing through a concave glass lens, scattering sound energy outward and creating an acoustic shadow behind the balloon where sound is muffled.",
+      "Commercial saturation divers maintaining offshore subsea communications cables live in hyperbaric heliox (helium-oxygen) atmospheres that render human speech completely unintelligible, requiring surface support crews to rely on real-time digital 'helium speech unscramblers' that downshift formant frequencies via fast Fourier transforms to keep operations safe.",
+      "In the 1870s, physicist John Tyndall first demonstrated acoustic refraction to the Royal Institution using gas-filled collodion balloons, showing that sound waves could be focused to a pinpoint hotspot using slower carbon dioxide, or dispersed and defocused using coal gas and helium equivalents, proving acoustic ray theory matched optical lenses.",
+      "Acoustic researchers still cannot fully model the 'hyperbaric helium paradox': in high-pressure helium mixtures, lower speech formants fail to shift at the predictable mathematical rate seen in upper formants, leaving scientists debating whether this discrepancy is caused by complex vocal-tract tissue wall compliance or subconscious, involuntary human neuromotor adjustments to tongue placement.",
+      "Helium makes voice transients sound unusually crisp because it eliminates molecular relaxation: diatomic atmospheric gases like nitrogen and oxygen absorb high-frequency sound energy by absorbing acoustic pressure waves into molecular vibrations, whereas monatomic helium has zero internal vibrational modes, drastically reducing high-frequency sound attenuation."
+    ],
+    "grounded": true
   }
 }
