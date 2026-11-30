@@ -499,6 +499,15 @@
         "clarity": 8.0,
         "coherence": 8.0,
         "overall": 7.14
+      },
+      "final_qa": {
+        "footage_matches_narration": 4,
+        "visual_variety": 8,
+        "caption_legible": 9,
+        "narration_flow": 8,
+        "biggest_issue": "Several clips such as the insect, street scene, and city traffic are completely irrelevant stock footage.",
+        "audio_judged": true,
+        "aborted": true
       }
     }
   ]
