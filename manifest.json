@@ -1,96 +1,96 @@
 {
-  "title": "Where Your Memories Actually Live",
-  "viewer_job": "EXISTENTIAL_CHILL",
-  "keyword": "sea slug intelligence",
-  "metaphor": "cellular memory code",
+  "title": "You Are Not The Same Person",
+  "viewer_job": "SOCIAL_CURRENCY",
+  "keyword": "brand new body",
+  "metaphor": "cellular turnover ship of theseus",
   "vibe": "awe",
-  "hook": "Right now, your brain stores memories using the exact chemistry of a sea slug.",
-  "hook_headline": "MEMORY IS NOT WIRED",
-  "script": "Right now, your brain stores memories using the exact chemistry of a sea slug. Could this simple creature solving problems hold the cure for human memory disorders? When scientists extracted genetic material from trained slugs and injected it into untrained ones, the learned response transferred. Physical brain connections never carried it. Even after researchers chemically dissolved their synapses, the sea slugs restored their learned intelligence intact. That shared molecular switch now drives modern trials to reverse human cognitive decline. If memories survive inside cellular code rather than wired circuits, can brain disease ever truly erase who you are?",
+  "hook": "Every time you look in the mirror, almost nothing looking back is original.",
+  "hook_headline": "WHO ARE YOU REALLY?",
+  "script": "Every time you look in the mirror, almost nothing looking back is original. Are you actually the same person you were ten years ago? Your gut lining rebuilds every few days, and your skeleton fully renews every decade. But the neurons in your brain and the lenses of your eyes are as old as you. That means every injury they suffer is permanent, with no fresh cells to replace them. Cold War atomic fallout proved your cortex cells have been with you since birth. You are lifelong thoughts and ancient eyes, looking through a body that constantly rebuilds.",
   "scenes": [
     {
       "id": 1,
       "duration": 4,
-      "voiceover": "Right now, your brain stores memories using the exact chemistry of a sea slug.",
-      "on_screen_text": "SEA SLUG MEMORY",
-      "search_query": "sea slug crawling ocean reef",
+      "voiceover": "Every time you look in the mirror, almost nothing looking back is original.",
+      "on_screen_text": "A BRAND NEW BODY",
+      "search_query": "bathroom mirror reflection person",
       "motion": "zoom_in",
       "footage_mode": "ai"
     },
     {
       "id": 2,
-      "duration": 5,
-      "voiceover": "Could this simple creature solving problems hold the cure for human memory disorders?",
-      "on_screen_text": "SEA SLUG INTELLIGENCE",
-      "search_query": "sea slug problem-solving",
-      "motion": "zoom_in",
+      "duration": 4,
+      "voiceover": "Are you actually the same person you were ten years ago?",
+      "on_screen_text": "THE SAME PERSON?",
+      "search_query": "old photographs fading",
+      "motion": "zoom_out",
       "footage_mode": "real"
     },
     {
       "id": 3,
-      "duration": 6,
-      "voiceover": "When scientists extracted genetic material from trained slugs and injected it into untrained ones, the learned response transferred.",
-      "on_screen_text": "INJECTED MEMORY",
-      "search_query": "pipette dropping liquid laboratory",
+      "duration": 5,
+      "voiceover": "Your gut lining rebuilds every few days, and your skeleton fully renews every decade.",
+      "on_screen_text": "CONSTANT REBUILD",
+      "search_query": "hourglass sand falling",
       "motion": "zoom_in",
       "footage_mode": "real"
     },
     {
       "id": 4,
-      "duration": 3,
-      "voiceover": "Physical brain connections never carried it.",
-      "on_screen_text": "NOT IN SYNAPSES",
-      "search_query": "fiber optic lights glowing",
-      "motion": "static",
+      "duration": 6,
+      "voiceover": "But the neurons in your brain and the lenses of your eyes are as old as you.",
+      "on_screen_text": "ORIGINAL FROM BIRTH",
+      "search_query": "macro eye pupil dilation",
+      "motion": "zoom_out",
       "footage_mode": "real"
     },
     {
       "id": 5,
-      "duration": 6,
-      "voiceover": "Even after researchers chemically dissolved their synapses, the sea slugs restored their learned intelligence intact.",
-      "on_screen_text": "MEMORY SURVIVES",
-      "search_query": "sea slug learning experiments",
+      "duration": 2,
+      "voiceover": "That means every injury they suffer is permanent, with no fresh cells to replace them.",
+      "on_screen_text": "NEVER REPLACED",
+      "search_query": "human eye blinking slow motion",
       "motion": "zoom_out",
       "footage_mode": "real"
     },
     {
       "id": 6,
       "duration": 5,
-      "voiceover": "That shared molecular switch now drives modern trials to reverse human cognitive decline.",
-      "on_screen_text": "HUMAN DISCOVERY",
-      "search_query": "marine biology intelligence research",
-      "motion": "pan",
+      "voiceover": "Cold War atomic fallout proved your cortex cells have been with you since birth.",
+      "on_screen_text": "LOCKED IN TIME",
+      "search_query": "vintage nuclear test explosion",
+      "motion": "zoom_in",
       "footage_mode": "real"
     },
     {
       "id": 7,
-      "duration": 6,
-      "voiceover": "If memories survive inside cellular code rather than wired circuits, can brain disease ever truly erase who you are?",
-      "on_screen_text": "ARE MEMORIES PERMANENT",
-      "search_query": "person silhouette ocean sunset",
+      "duration": 5,
+      "voiceover": "You are lifelong thoughts and ancient eyes, looking through a body that constantly rebuilds.",
+      "on_screen_text": "WHO ARE YOU?",
+      "search_query": "time lapse city people",
       "motion": "zoom_out",
       "footage_mode": "ai"
     }
   ],
   "captions": [
-    "Groundbreaking research into sea slug intelligence suggests memory might not be stored in brain wiring at all. Do you think memories are permanent or physical?",
-    "How sea slug intelligence is completely rewriting how neuroscientists understand human memory.",
-    "The chemistry that stores a sea slug's memories is identical to your own."
+    "You get a brand new body every few years, but are you still the same person? Drop your take below.",
+    "Almost every cell in your skeleton and skin replaces itself, but your eyes and brain never do.",
+    "Cold War radiation proved your brain neurons have been with you since the year you were born."
   ],
   "hashtags": [
-    "#science",
-    "#neuroscience",
     "#biology",
-    "#ocean",
-    "#memory",
-    "#facts"
+    "#science",
+    "#psychology",
+    "#humanbody",
+    "#philosophy",
+    "#learnontiktok"
   ],
   "render": {
     "voice": "en-US-GuyNeural",
     "rate": "-5%",
     "resolution": "1080x1920"
   },
-  "video_id": "science_2026-11-29_where-your-memories-actually-live",
-  "cta_style": "COMMENT",
-  "domain": "marine_biology"
+  "video_id": "science_2026-11-30_you-are-not-the-same-person",
+  "cta_style": "LOOP",
+  "domain": "body"
 }

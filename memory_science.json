@@ -1,45 +1,6 @@
 {
   "history": [
     {
-      "video_id": "science_2026-09-10_the-universe-you-can-t-see-part-1",
-      "metaphor": "kitchen counter physics",
-      "viewer_job": "EXISTENTIAL_CHILL",
-      "cta_style": "COMMENT",
-      "hook_frame": "DIRECT_QUESTION",
-      "title": "The Universe You Can't See: Part 1",
-      "fact_id": "banana_radioactive",
-      "domain": "physics",
-      "hook": "Part one: fresh bananas emit real nuclear radiation into your home.",
-      "vibe": "awe",
-      "structure": {
-        "scene_count": 10,
-        "used_whatif": true
-      },
-      "series": {
-        "name": "The Universe You Can't See",
-        "part": 1
-      },
-      "quality": {
-        "hook": 6.0,
-        "surprise": 5.0,
-        "escalation": 8.0,
-        "payoff": 6.0,
-        "rewatch": 8.0,
-        "clarity": 9.0,
-        "coherence": 8.0,
-        "overall": 7.14
-      },
-      "final_qa": {
-        "footage_matches_narration": 6,
-        "visual_variety": 6,
-        "caption_legible": 7,
-        "narration_flow": 7,
-        "biggest_issue": "Frame 3 is a plain blank background offering zero visual context.",
-        "audio_judged": true,
-        "aborted": false
-      }
-    },
-    {
       "video_id": "science_2026-11-21_the-hidden-giant-under-oregon",
       "metaphor": "underground forest giant",
       "viewer_job": "MYTH_BUSTER",
@@ -511,6 +472,33 @@
         "biggest_issue": "Multiple frames are completely black or show irrelevant footage like a fisherman at sunset.",
         "audio_judged": true,
         "aborted": true
+      }
+    },
+    {
+      "video_id": "science_2026-11-30_you-are-not-the-same-person",
+      "metaphor": "cellular turnover ship of theseus",
+      "viewer_job": "SOCIAL_CURRENCY",
+      "cta_style": "LOOP",
+      "hook_frame": "EVERYDAY_UNSEEN",
+      "title": "You Are Not The Same Person",
+      "fact_id": "cell_replacement",
+      "domain": "body",
+      "hook": "Every time you look in the mirror, almost nothing looking back is original.",
+      "vibe": "awe",
+      "structure": {
+        "scene_count": 7,
+        "used_whatif": true
+      },
+      "series": null,
+      "quality": {
+        "hook": 7.0,
+        "surprise": 6.0,
+        "escalation": 7.0,
+        "payoff": 7.0,
+        "rewatch": 7.0,
+        "clarity": 8.0,
+        "coherence": 8.0,
+        "overall": 7.14
       }
     }
   ]
