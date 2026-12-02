@@ -499,6 +499,15 @@
         "clarity": 9.0,
         "coherence": 9.0,
         "overall": 8.29
+      },
+      "final_qa": {
+        "footage_matches_narration": 9,
+        "visual_variety": 9,
+        "caption_legible": 10,
+        "narration_flow": 10,
+        "biggest_issue": "none",
+        "audio_judged": true,
+        "aborted": false
       }
     }
   ]
