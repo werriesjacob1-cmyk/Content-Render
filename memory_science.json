@@ -1,42 +1,6 @@
 {
   "history": [
     {
-      "video_id": "science_2026-11-21_the-hidden-giant-under-oregon",
-      "metaphor": "underground forest giant",
-      "viewer_job": "MYTH_BUSTER",
-      "cta_style": "LOOP",
-      "hook_frame": "EVERYDAY_UNSEEN",
-      "title": "The Hidden Giant Under Oregon",
-      "fact_id": "largest_fungus",
-      "domain": "fungi",
-      "hook": "Your boots could be walking across the largest living thing on Earth.",
-      "vibe": "awe",
-      "structure": {
-        "scene_count": 7,
-        "used_whatif": true
-      },
-      "series": null,
-      "quality": {
-        "hook": 7.0,
-        "surprise": 6.0,
-        "escalation": 8.0,
-        "payoff": 7.0,
-        "rewatch": 8.0,
-        "clarity": 9.0,
-        "coherence": 9.0,
-        "overall": 7.71
-      },
-      "final_qa": {
-        "footage_matches_narration": 8,
-        "visual_variety": 8,
-        "caption_legible": 10,
-        "narration_flow": 9,
-        "biggest_issue": "none",
-        "audio_judged": true,
-        "aborted": false
-      }
-    },
-    {
       "video_id": "science_2026-11-22_amoeba-memory-without-a-brain",
       "metaphor": "single celled intelligence",
       "viewer_job": "REFRAME",
@@ -508,6 +472,33 @@
         "biggest_issue": "Several clips such as the insect, street scene, and city traffic are completely irrelevant stock footage.",
         "audio_judged": true,
         "aborted": true
+      }
+    },
+    {
+      "video_id": "science_2026-12-02_the-fibonacci-myth-in-nature",
+      "metaphor": "geometry of growth",
+      "viewer_job": "MYTH_BUSTER",
+      "cta_style": "SAVE_WORTHY",
+      "hook_frame": "CHALLENGE",
+      "title": "The Fibonacci Myth in Nature",
+      "fact_id": "mathematical_universe",
+      "domain": "math",
+      "hook": "Name nature's most famous Fibonacci spiral \u2014 whatever you picture is probably wrong.",
+      "vibe": "awe",
+      "structure": {
+        "scene_count": 7,
+        "used_whatif": true
+      },
+      "series": null,
+      "quality": {
+        "hook": 8.0,
+        "surprise": 8.0,
+        "escalation": 8.0,
+        "payoff": 8.0,
+        "rewatch": 8.0,
+        "clarity": 9.0,
+        "coherence": 9.0,
+        "overall": 8.29
       }
     }
   ]
