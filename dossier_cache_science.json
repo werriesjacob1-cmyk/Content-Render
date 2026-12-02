@@ -1483,5 +1483,19 @@
       "Helium makes voice transients sound unusually crisp because it eliminates molecular relaxation: diatomic atmospheric gases like nitrogen and oxygen absorb high-frequency sound energy by absorbing acoustic pressure waves into molecular vibrations, whereas monatomic helium has zero internal vibrational modes, drastically reducing high-frequency sound attenuation."
     ],
     "grounded": true
+  },
+  "f2bb6635d3e196fb": {
+    "facts": [
+      "Basque (Euskara) is spoken by roughly 750,000 people today, yet it is the sole surviving pre-Indo-European language in Western Europe\u2014surviving intact across more than 4,500 years while virtually every other indigenous tongue from Iberia to the Urals was erased and replaced by Celtic, Germanic, Slavic, and Romance expansions.",
+      "The language functions via polypersonal verb agreement paired with ergative-absolutive case alignment: a single conjugated verb simultaneously encodes the person, number, and grammatical role of the subject, direct object, and indirect object, appending the ergative suffix '-k' exclusively to transitive subjects while treating the subject of an intransitive sentence identically to a direct object.",
+      "Basque holds the uncontested title of Europe's only absolute genealogical language isolate: despite centuries of systematic comparative linguistics, it shares zero demonstrable phylogenetic relationship with any other living or extinct language family on Earth.",
+      "Contrary to the enduring myth that Basque survived because its speakers hid in impenetrable Pyrenean valleys, archaeology reveals Roman cities like Pompaelo (modern Pamplona) and Roman mining roads ran straight through Basque territory; the language survived because Basque elites actively collaborated with the Roman Empire as military auxiliaries rather than resisting, preserving their domestic tongue under imperial treaties.",
+      "To grasp Basque's temporal endurance: ancestral Vasconic was already being spoken across the Pyrenees when Egyptian laborers were dragging the foundation stones of the Great Pyramid of Giza, surviving long enough to witness the birth, global dominance, and eventual death of Latin.",
+      "American cowboy culture bears a direct linguistic fingerprint from Basque: the word 'chaparral'\u2014which gave rise to the leather 'chaps' worn by ranchers\u2014derives from the Basque word 'txapar' (dwarf evergreen oak), brought to the American Southwest by 19th-century Basque shepherds.",
+      "In June 2021, archaeologists excavating the Irulegi settlement near Pamplona unearthed a 2,100-year-old bronze hand inscribed with the word 'sorioneku' in a localized script, directly linking to modern Basque 'zorioneko' ('of good fortune') and demolishing the century-old consensus that the ancient Vascones were illiterate prior to Latin contact.",
+      "Linguists remain completely unable to identify where Basque's root vocabulary originated: exhaustive attempts to link it to the Caucasian, Berber, Etruscan, or Siberian Yeniseian language families using the comparative method have failed to yield a single verifiable, non-coincidental sound correspondence.",
+      "Basque arithmetic is strictly vigesimal (base-20), structurally echoing the numeral system of the ancient Maya: to say the number 99 ('laurogeita hemeretzi'), a Basque speaker literally calculates 'four-twenties-and-nineteen' ((4 \u00d7 20) + 19) rather than using tens-based decimal phrasing."
+    ],
+    "grounded": true
   }
 }
