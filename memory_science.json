@@ -1,45 +1,6 @@
 {
   "history": [
     {
-      "video_id": "science_2026-11-22_amoeba-memory-without-a-brain",
-      "metaphor": "single celled intelligence",
-      "viewer_job": "REFRAME",
-      "cta_style": "SAVE_WORTHY",
-      "hook_frame": "COMPARISON_COLLISION",
-      "title": "Amoeba Memory Without a Brain",
-      "fact_id": "memory_of_amoeba",
-      "domain": "biology",
-      "hook": "Part one: human memory requires complex neurons, yet a brainless amoeba remembers its meals.",
-      "vibe": "awe",
-      "structure": {
-        "scene_count": 8,
-        "used_whatif": true
-      },
-      "series": {
-        "name": "Things Happening In Your Body Right Now",
-        "part": 1
-      },
-      "quality": {
-        "hook": 6.0,
-        "surprise": 8.0,
-        "escalation": 7.0,
-        "payoff": 8.0,
-        "rewatch": 1.0,
-        "clarity": 9.0,
-        "coherence": 9.0,
-        "overall": 6.86
-      },
-      "final_qa": {
-        "footage_matches_narration": 6,
-        "visual_variety": 6,
-        "caption_legible": 8,
-        "narration_flow": 9,
-        "biggest_issue": "Frame 3 is a completely blank black screen, disrupting visual continuity.",
-        "audio_judged": true,
-        "aborted": false
-      }
-    },
-    {
       "video_id": "science_2026-11-23_the-waterfall-beneath-the-sea",
       "metaphor": "ocean circulation engine",
       "viewer_job": "SOCIAL_CURRENCY",
@@ -508,6 +469,33 @@
         "biggest_issue": "none",
         "audio_judged": true,
         "aborted": false
+      }
+    },
+    {
+      "video_id": "science_2026-12-03_why-your-phone-needs-einstein",
+      "metaphor": "relativity in your pocket",
+      "viewer_job": "SOCIAL_CURRENCY",
+      "cta_style": "COMMENT",
+      "hook_frame": "COMPARISON_COLLISION",
+      "title": "Why Your Phone Needs Einstein",
+      "fact_id": "gps_relativity",
+      "domain": "physics",
+      "hook": "Einstein's chalkboard physics quietly steers your car through ordinary morning traffic.",
+      "vibe": "awe",
+      "structure": {
+        "scene_count": 7,
+        "used_whatif": true
+      },
+      "series": null,
+      "quality": {
+        "hook": 6.0,
+        "surprise": 7.0,
+        "escalation": 8.0,
+        "payoff": 8.0,
+        "rewatch": 8.0,
+        "clarity": 9.0,
+        "coherence": 9.0,
+        "overall": 7.86
       }
     }
   ]

@@ -1,88 +1,87 @@
 {
-  "title": "The Fibonacci Myth in Nature",
-  "viewer_job": "MYTH_BUSTER",
-  "keyword": "Fibonacci sequence",
-  "metaphor": "geometry of growth",
+  "title": "Why Your Phone Needs Einstein",
+  "viewer_job": "SOCIAL_CURRENCY",
+  "keyword": "bending time",
+  "metaphor": "relativity in your pocket",
   "vibe": "awe",
-  "hook": "Name nature's most famous Fibonacci spiral \u2014 whatever you picture is probably wrong.",
-  "hook_headline": "YOU'VE BEEN LIED TO",
-  "script": "Name nature's most famous Fibonacci spiral \u2014 whatever you picture is probably wrong. Does the Fibonacci sequence actually hold the universal blueprint of nature? Textbooks always showcase the nautilus shell, yet its real curve completely fails the mathematics. The true pattern appears in sunflowers, adding the previous two numbers together as seeds pack tight. But plants do not calculate equations. Even drops of magnetic liquid naturally organize into these spirals just to push apart. The pattern is not a code written into life, but physics finding the room to exist.",
+  "hook": "Einstein's chalkboard physics quietly steers your car through ordinary morning traffic.",
+  "hook_headline": "YOUR PHONE BENDS TIME",
+  "script": "Einstein's chalkboard physics quietly steers your car through ordinary morning traffic. What happens if our navigation satellites simply ignore relativity? Because Earth's gravity weakens higher up, orbital time runs faster than time on the ground. Without a precise clock correction, your map drifts off by seven miles every day. In nineteen seventy-seven, skeptical military engineers actually launched a satellite with an Einstein override switch. Reality forced them to flip it. If clocks naturally run at different speeds across altitude, does an absolute present even exist?",
   "scenes": [
     {
       "id": 1,
-      "duration": 4,
-      "voiceover": "Name nature's most famous Fibonacci spiral \u2014 whatever you picture is probably wrong.",
-      "on_screen_text": "Fibonacci sequence myth",
-      "search_query": "nautilus shell spiral",
+      "duration": 5,
+      "voiceover": "Einstein's chalkboard physics quietly steers your car through ordinary morning traffic.",
+      "on_screen_text": "COSMIC COMMUTE",
+      "search_query": "car dashboard navigation map",
       "motion": "zoom_in",
       "footage_mode": "ai"
     },
     {
       "id": 2,
       "duration": 4,
-      "voiceover": "Does the Fibonacci sequence actually hold the universal blueprint of nature?",
-      "on_screen_text": "universal blueprint?",
-      "search_query": "mathematical patterns",
-      "motion": "zoom_in",
+      "voiceover": "What happens if our navigation satellites simply ignore relativity?",
+      "on_screen_text": "IGNORING EINSTEIN?",
+      "search_query": "gps navigation phone",
+      "motion": "static",
       "footage_mode": "real"
     },
     {
       "id": 3,
       "duration": 5,
-      "voiceover": "Textbooks always showcase the nautilus shell, yet its real curve completely fails the mathematics.",
-      "on_screen_text": "the shell fails",
-      "search_query": "spiral seashell ocean",
+      "voiceover": "Because Earth's gravity weakens higher up, orbital time runs faster than time on the ground.",
+      "on_screen_text": "BENDING TIME",
+      "search_query": "satellite orbit earth",
       "motion": "zoom_out",
       "footage_mode": "real"
     },
     {
       "id": 4,
       "duration": 5,
-      "voiceover": "The true pattern appears in sunflowers, adding the previous two numbers together as seeds pack tight.",
-      "on_screen_text": "Fibonacci sequence in nature",
-      "search_query": "sunflower blooming timelapse",
-      "motion": "zoom_in",
+      "voiceover": "Without a precise clock correction, your map drifts off by seven miles every day.",
+      "on_screen_text": "MILES OFF COURSE",
+      "search_query": "city map aerial",
+      "motion": "zoom_out",
       "footage_mode": "real"
     },
     {
       "id": 5,
-      "duration": 3,
-      "voiceover": "But plants do not calculate equations.",
-      "on_screen_text": "no math required",
-      "search_query": "green plant sprouting",
-      "motion": "pan",
+      "duration": 5,
+      "voiceover": "In nineteen seventy-seven, skeptical military engineers actually launched a satellite with an Einstein override switch.",
+      "on_screen_text": "THE SKEPTIC SWITCH",
+      "search_query": "rocket launch night",
+      "motion": "zoom_in",
       "footage_mode": "real"
     },
     {
       "id": 6,
-      "duration": 5,
-      "voiceover": "Even drops of magnetic liquid naturally organize into these spirals just to push apart.",
-      "on_screen_text": "magnetic fluid spirals",
-      "search_query": "magnetic fluid ferrofluid",
-      "motion": "zoom_in",
+      "duration": 3,
+      "voiceover": "Reality forced them to flip it.",
+      "on_screen_text": "PROVEN RIGHT",
+      "search_query": "control room screens",
+      "motion": "static",
       "footage_mode": "real"
     },
     {
       "id": 7,
-      "duration": 6,
-      "voiceover": "The pattern is not a code written into life, but physics finding the room to exist.",
-      "on_screen_text": "pure physical geometry",
-      "search_query": "golden ratio",
-      "motion": "zoom_in",
+      "duration": 5,
+      "voiceover": "If clocks naturally run at different speeds across altitude, does an absolute present even exist?",
+      "on_screen_text": "BENDING TIME",
+      "search_query": "earth horizon from space",
+      "motion": "zoom_out",
       "footage_mode": "ai"
     }
   ],
   "captions": [
-    "Did you think nautilus shells followed the Fibonacci sequence, or did you know it was a myth?",
-    "Why nature's most famous mathematical spiral is completely misunderstood.",
-    "The surprising physics behind spiral patterns in sunflowers and magnetic drops."
+    "Every map app relies on bending time. If altitude changes the flow of time, does 'right now' mean the same thing everywhere?",
+    "The military literally put an off switch on Einstein's theory.",
+    "Your phone corrects for relativity every single second."
   ],
   "hashtags": [
-    "#science",
-    "#nature",
-    "#math",
     "#physics",
-    "#biology",
+    "#space",
+    "#science",
+    "#astronomy",
     "#learnontiktok"
   ],
   "render": {
@@ -90,7 +89,7 @@
     "rate": "-5%",
     "resolution": "1080x1920"
   },
-  "video_id": "science_2026-12-02_the-fibonacci-myth-in-nature",
-  "cta_style": "SAVE_WORTHY",
-  "domain": "math"
+  "video_id": "science_2026-12-03_why-your-phone-needs-einstein",
+  "cta_style": "COMMENT",
+  "domain": "physics"
 }
