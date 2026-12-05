@@ -6444,6 +6444,24 @@
         "basalt trapped atmosphere",
         "800 million year air bubbles"
       ]
+    },
+    {
+      "id": "singing_dunes",
+      "domain": "earth",
+      "fact": "Certain sand dunes emit audible humming tones when wind moves the grains in just the right way.",
+      "angle": "singing_dunes",
+      "key_terms": [
+        "real",
+        "sand",
+        "sound"
+      ],
+      "whatif": "What if you could hear a desert sing as the wind sweeps over it?",
+      "wow": "The pitch rises with humidity, producing notes up to 100 Hz that can be recorded with a handheld microphone.",
+      "queries": [
+        "singing sand dunes sound",
+        "singing dunes video",
+        "sand dune acoustic phenomenon"
+      ]
     }
   ]
 }
