@@ -6462,6 +6462,96 @@
         "singing dunes video",
         "sand dune acoustic phenomenon"
       ]
+    },
+    {
+      "id": "gallium_climb",
+      "domain": "chemistry",
+      "fact": "Liquid gallium melts at 30 °C and will climb up a glass surface, forming a mirror‑like film against gravity.",
+      "angle": "metal_fluid",
+      "key_terms": [
+        "gallium",
+        "melting",
+        "surface_tension"
+      ],
+      "whatif": "What if a metal could flow upward on a wall like water does down?",
+      "wow": "The gallium film can become perfectly smooth, reflecting images as clearly as a polished mirror.",
+      "queries": [
+        "gallium melting on glass",
+        "gallium climbing glass video",
+        "liquid metal surface tension"
+      ]
+    },
+    {
+      "id": "light_pressure_move",
+      "domain": "physics",
+      "fact": "A single photon can impart enough pressure to move a microscopic mirror, a motion measurable with laser interferometry.",
+      "angle": "photon_push",
+      "key_terms": [
+        "photon",
+        "radiation_pressure",
+        "interferometer"
+      ],
+      "whatif": "What if light itself could push objects?",
+      "wow": "The mirror’s displacement is on the order of a femtometer—still detectable with modern equipment.",
+      "queries": [
+        "photon pressure experiment",
+        "laser interferometer moving mirror",
+        "light pushing tiny object"
+      ]
+    },
+    {
+      "id": "synesthetic_taste",
+      "domain": "biology",
+      "fact": "People with synesthesia can taste colors, experiencing distinct flavors when they see reds, blues, or yellows.",
+      "angle": "taste_color",
+      "key_terms": [
+        "synesthesia",
+        "taste",
+        "color"
+      ],
+      "whatif": "What if seeing a blue sky made you crave blueberry ice cream?",
+      "wow": "Neuroimaging shows the gustatory cortex lights up alongside visual areas during the experience.",
+      "queries": [
+        "synesthesia taste color",
+        "brain scan synesthesia",
+        "person tasting colors"
+      ]
+    },
+    {
+      "id": "moon_coffee_boils",
+      "domain": "physics",
+      "fact": "On the Moon, a cup of coffee would boil at 0 °C because the near‑vacuum drops the boiling point dramatically.",
+      "angle": "moon_boiling",
+      "key_terms": [
+        "Moon",
+        "boiling_point",
+        "vacuum"
+      ],
+      "whatif": "What if you tried to brew coffee on the lunar surface?",
+      "wow": "Even a cold mug would release steam instantly, forming a tiny cloud that freezes into frost within seconds.",
+      "queries": [
+        "coffee boiling on moon",
+        "lunar vacuum boiling point",
+        "moon low pressure experiment"
+      ]
+    },
+    {
+      "id": "fire_rainbow",
+      "domain": "earth",
+      "fact": "A circumhorizontal arc, often called a fire rainbow, appears high in the sky when sunlight refracts through plate‑shaped ice crystals.",
+      "angle": "ice_arc",
+      "key_terms": [
+        "circumhorizontal_arc",
+        "ice_crystals",
+        "rainbow"
+      ],
+      "whatif": "What if the sky could paint a rainbow made of fire?",
+      "wow": "The band can stretch over 100 km and is visible only when the Sun is higher than 58° above the horizon.",
+      "queries": [
+        "fire rainbow sky",
+        "circumhorizontal arc photo",
+        "ice crystal rainbow"
+      ]
     }
   ]
 }
